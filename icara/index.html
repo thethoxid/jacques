@@ -75,7 +75,7 @@ a{color:#0A6F99}a:hover{color:#123B4A}
 .moldura{display:flex;flex-direction:column;padding:8px;gap:8px;border-radius:22px}.lado{position:relative;flex:none;padding:14px 10px 8px;gap:10px}.lado nav{flex-direction:row!important}.it{width:auto;padding:0 14px;min-height:44px}.sub{display:none!important}.entra{display:flex;flex-direction:column;padding:8px;gap:8px;border-radius:22px}.entra .kv{flex:1;min-height:220px}.porta{padding:28px 22px}.anual{overflow:visible}.bloco{display:block}.cat{min-width:0;margin-left:38px;margin-right:auto}.ob{max-width:calc(100% - var(--r) - 14px)}
 .palco{flex:1}.kv{padding:24px;min-height:300px}.kv .arte{inset:0 0 45% 0;-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}.kv h1{font-size:42px!important}
 .ab{height:auto;min-height:100%}.tres,.caixas{grid-template-columns:minmax(0,1fr)}.ct{min-height:76px;padding:10px}
-.topo{padding:20px 12px 16px}.topo h1{font-size:44px}.meses{scroll-snap-type:x proximity}.mm{scroll-snap-align:start}.tela{height:auto}.dupla{display:flex;flex-direction:column}.capa{min-height:0;padding:20px}.capa h2{font-size:38px!important}.gente{margin:0 -20px -8px;padding-top:14px;--w:58px!important}.pe{position:absolute;top:10px;right:12px;border:0!important;padding:0!important;margin:0!important}.pe>span{display:none}.pe .bt{min-height:44px;padding:0 16px;background:#DDEFF7;color:#123B4A!important}.dest{font-size:44px}}
+.topo{padding:20px 12px 16px}.topo h1{font-size:44px}.meses{scroll-snap-type:x proximity}.mm{scroll-snap-align:start}.tela{height:auto}.dupla{display:flex;flex-direction:column}.capa{min-height:0;padding:20px}.capa h2{font-size:38px!important}.gente{margin:0 -20px -8px;padding-top:14px;--w:58px!important}.lado>img{width:128px!important;height:32px!important;margin:6px 0 6px 6px!important}.pe{position:absolute;top:10px;right:12px;flex-direction:row!important;align-items:center;gap:12px!important;border:0!important;padding:0!important;margin:0!important}.pe>span{display:none}.pe .bt{min-height:44px;padding:0 16px;background:#DDEFF7;color:#123B4A!important}.dest{font-size:44px}}
 @media (max-width:800px){.raiz{padding:6px}}
 @media (prefers-reduced-motion:reduce){.raiz *{transition:none!important}}
 html{background:#E4E0D4}
@@ -159,7 +159,7 @@ html{background:#E4E0D4}
 </button>
 <button type="button" class="ct" onClick="{{ irContinuas }}">
 <span aria-hidden="true" style="flex: none; width: 66px; height: 66px; border-radius: 14px; background: #F4C66B; display: grid; place-items: center"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#123B4A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6" r="2.4" stroke="#FFFFFF"></circle><path d="M8 13.5V13a4 4 0 0 1 8 0v.5" stroke="#FFFFFF"></path><circle cx="5" cy="9" r="2"></circle><circle cx="19" cy="9" r="2"></circle><path d="M2 14.5a3 3 0 0 1 5-1.6M22 14.5a3 3 0 0 0-5-1.6M2.5 17H21.5C20 20 16 21 12 21S4 20 2.5 17Z"></path></svg></span>
-<span><strong style="display: block; font-size: 20px; font-weight: 700">Todo mês</strong><span style="color: #47636E">10 atividades contínuas</span></span>
+<span><strong style="display: block; font-size: 20px; font-weight: 700">Recorrentes</strong><span style="color: #47636E">{{ recorrentes }}</span></span>
 </button>
 <button type="button" class="ct" onClick="{{ nav.arquivos.ir }}">
 <span aria-hidden="true" style="flex: none; width: 66px; height: 66px; border-radius: 14px; background: #123B4A; display: grid; place-items: center"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#86D0E8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 11V8L14 3H6a1.5 1.5 0 0 0-1.5 1.5v15A1.5 1.5 0 0 0 6 21H11M14 3V8H19M8 12H13M8 16H11"></path><circle cx="17" cy="17" r="4" stroke="#F4C66B"></circle><path d="M15.3 17L16.6 18.3L18.8 15.9" stroke="#F4C66B"></path></svg></span>
@@ -230,7 +230,7 @@ html{background:#E4E0D4}
 <button type="button" class="seta" aria-label="Mês anterior" onClick="{{ anterior }}"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4L6 9L11 14"></path></svg></button>
 <button type="button" class="seta" aria-label="Próximo mês" onClick="{{ proximo }}"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4L12 9L7 14"></path></svg></button>
 </div>
-<h2 style="margin: 14px 0 0; font-size: 50px; line-height: 1; font-weight: 800; letter-spacing: -0.045em; font-stretch: 110%">{{ tituloMes }}</h2>
+<h2 style="margin: 14px 0 0; font-size: 45px; line-height: 1; font-weight: 800; letter-spacing: -0.045em; font-stretch: 110%">{{ tituloMes }}</h2>
 <p style="margin: 12px 0 0; font-size: 18px; color: #DCEBF1">{{ andamento }}</p>
 <p style="margin: 4px 0 0; font-size: 18px; color: #F5B891">{{ pendencias }}</p>
 <p style="margin: 6px 0 0; font-size: 15px; line-height: 1.35; color: #A9CBD8">{{ nomeCat }}</p>
@@ -417,7 +417,7 @@ const tamanho = (n) => n >= 1048576 ? (n / 1048576).toFixed(1).replace('.', ',')
 const dataBr = (v) => v.slice(8) + '/' + v.slice(5, 7) + '/' + v.slice(0, 4);
 const ABRE = { '#atividades': 'atividades', '#arquivos': 'arquivos' };
 const CAT = { p: ['Prefeito Amigo', '#F4C66B'], c: ['CMDCA', '#86D0E8'], i: ['CMDPI', '#8FD6C8'] };
-const MES = ['Todo mês','Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+const MES = ['Recorrentes','Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
 const NOMES = { abertura: 'Abertura', atividades: 'Atividades', arquivos: 'Arquivos' };
 const TIPOS = { a: ['Aguardando', '#F4C66B', 'M10 2.5a7.5 7.5 0 1 0 0 15a7.5 7.5 0 0 0 0-15M10 6V10L12.8 11.8'], u: ['Precisa de resposta', '#D9692A', 'M10 2.8L18 16.8H2ZM10 8V11.6M10 14.2V14.3'], n: ['Informação', '#86D0E8', 'M4.5 3.5H15.5A2 2 0 0 1 17.5 5.5V11.5A2 2 0 0 1 15.5 13.5H10L6 17V13.5H4.5A2 2 0 0 1 2.5 11.5V5.5A2 2 0 0 1 4.5 3.5ZM6.5 7H13.5M6.5 10H11'] };
 const diaMes = (v) => v.slice(8) + '/' + v.slice(5, 7);
@@ -470,12 +470,14 @@ this.setState({ envio: null });
 confirma(chave, fn) { return () => { if (this.state.certeza === chave) fn(); else { this.setState({ certeza: chave }); clearTimeout(this.tc); this.tc = setTimeout(() => this.setState({ certeza: '' }), 5000); } }; }
 ir(tela, extra, e) {
 try { history.replaceState(null, '', tela === 'abertura' ? location.pathname : '#' + tela); } catch (x) {}
-if (tela === this.state.tela) { this.setState(extra || {}); return; }
 const troca = Object.assign({ tela, form: null, nota: null }, extra);
+// clique durante a passagem: vale o último
+if (this.state.fase === 'cobre') { this.vai = troca; this.setState({ destino: NOMES[tela] }); return; }
+if (tela === this.state.tela) { this.setState(extra || {}); return; }
 let calmo = false; try { calmo = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (x) {}
-if (calmo || this.state.fase === 'cobre') { this.setState(troca); return; }
-this.setState({ destino: NOMES[tela], fase: 'cobre' });
-this.t = setTimeout(() => { if (this.rolo) this.rolo.scrollTop = 0; this.setState(Object.assign(troca, { fase: 'abre' })); this.t = setTimeout(() => this.setState({ fase: '' }), 800); }, 860);
+if (calmo) { this.setState(troca); return; }
+clearTimeout(this.t); this.vai = troca; this.setState({ destino: NOMES[tela], fase: 'cobre' });
+this.t = setTimeout(() => { if (this.rolo) this.rolo.scrollTop = 0; this.setState(Object.assign(this.vai, { fase: 'abre' })); this.t = setTimeout(() => this.setState({ fase: '' }), 800); }, 860);
 }
 // leva a atividade para antes de outra (ou para o fim do mês); mudar de mês apaga o dia marcado
 mover(id, mes, antes) {
@@ -489,13 +491,13 @@ renderVals() {
 const s = this.state, { tela, cat, mes, aberta, dados, perfil } = s, editando = perfil === 'adm';
 const nav = {}, em = {};
 Object.keys(NOMES).forEach((k) => { em[k] = tela === k; nav[k] = { on: (s.fase === 'cobre' ? s.destino === NOMES[k] : tela === k) ? '1' : '0', ir: (e) => this.ir(k, k === 'atividades' ? { mes: ATUAL, cat: '', aberta: -1 } : null, e) }; });
-const filtros = ['p', 'c', 'i'].map((k) => ({ nome: CAT[k][0], cor: { p: '#E8A24A', c: '#0B86B8', i: '#2F9C88' }[k], on: tela === 'atividades' && mes < 0 && cat === k ? '1' : '0', ir: (e) => this.ir('atividades', { mes: -1, cat: k, aberta: -1 }, e) }));
+const filtros = ['', 'p', 'c', 'i'].map((k) => ({ nome: k ? CAT[k][0] : 'Todas', cor: { '': '#123B4A', p: '#E8A24A', c: '#0B86B8', i: '#2F9C88' }[k], on: tela === 'atividades' && cat === k ? '1' : '0', ir: (e) => this.ir('atividades', { mes: -1, cat: k, aberta: -1 }, e) }));
 const doCat = dados.map((d) => ({ d, i: d[7] })).filter((x) => !cat || x.d[0] === cat).sort((a, b) => b.d[5] - a.d[5]);
 const cats = ['', 'p', 'c', 'i'].map((k) => { const on = cat === k; return { nome: k ? CAT[k][0] : 'Todas', cor: k ? (on ? CAT[k][1] : { p: '#E8A24A', c: '#0B86B8', i: '#2F9C88' }[k]) : '#FFFFFF', ponto: k ? 'block' : 'none', on, fundo: on ? '#123B4A' : '#FFFFFF', texto: on ? '#FFFFFF' : '#123B4A', borda: on ? '#123B4A' : '#C9D5D8', pick: () => this.setState({ cat: k, aberta: -1 }) }; });
 const ordem = [1,2,3,4,5,6,7,8,9,10,11,12,0], doMes = doCat.filter((x) => mes < 0 || x.d[1] === mes), feitas = doMes.filter((x) => x.d[5] === 2).length;
 const sobre = (k) => (e) => { if (this.state.leva === -1) return; e.preventDefault(); e.stopPropagation(); if (this.state.alvo !== k) this.setState({ alvo: k }); };
 const solta = (k, antes) => (e) => { if (this.state.leva === -1) return; e.preventDefault(); e.stopPropagation(); this.mover(this.state.leva, k, antes); };
-const calendario = [{ alvo: '0', sobre: () => {}, solta: () => {}, curto: 'Ano todo', on: mes < 0 ? '1' : '0', fala: 'Ano todo, ' + doCat.length + ' atividades', pick: () => this.setState({ mes: -1, aberta: -1 }) }].concat(ordem.map((k) => ({ alvo: s.alvo === 'm' + k ? '1' : '0', sobre: sobre('m' + k), solta: solta(k), curto: k ? MES[k].slice(0, 3) : 'Todo mês', on: mes === k ? '1' : '0', fala: MES[k] + ', ' + doCat.filter((x) => x.d[1] === k).length + ' atividades', pick: () => this.setState({ mes: k, aberta: -1 }) })));
+const calendario = [{ alvo: '0', sobre: () => {}, solta: () => {}, curto: 'Ano todo', on: mes < 0 ? '1' : '0', fala: 'Ano todo, ' + doCat.length + ' atividades', pick: () => this.setState({ mes: -1, aberta: -1 }) }].concat(ordem.map((k) => ({ alvo: s.alvo === 'm' + k ? '1' : '0', sobre: sobre('m' + k), solta: solta(k), curto: k ? MES[k].slice(0, 3) : 'Recorrentes', on: mes === k ? '1' : '0', fala: MES[k] + ', ' + doCat.filter((x) => x.d[1] === k).length + ' atividades', pick: () => this.setState({ mes: k, aberta: -1 }) })));
 const passo = (n) => () => this.setState({ mes: ordem[(ordem.indexOf(mes) + n + 13) % 13], aberta: -1 });
 const gente = doMes.slice().sort((a, b) => b.d[5] - a.d[5]).map((x) => ({ cor: x.d[5] === 2 ? '#F4C66B' : '#86D0E8' }));
 const andamento = doMes.length + (doMes.length === 1 ? ' atividade' : ' atividades') + (feitas ? ', ' + feitas + (feitas === 1 ? ' concluída' : ' concluídas') : '');
@@ -523,12 +525,12 @@ const pend = doMes.reduce((n, x) => n + x.d[8].filter((o) => !o.ok && o.t !== 'n
 const nAtual = dados.filter((d) => d[1] === ATUAL).length;
 return { comObs: !!s.nota, q: Object.assign({}, q, { priv: q.priv ? '1' : '0', visto: q.priv ? 'M6 10.3L9 13L14 7.5' : 'M0 0' }), tipos: ['a', 'u', 'n'].map((k) => ({ nome: TIPOS[k][0], cor: k === 'u' ? '#A8420F' : '#47636E', icone: TIPOS[k][2], on: q.t === k ? '1' : '0', pick: () => anotar({ t: k }) })), anota: { texto: (e) => anotar({ texto: e.target.value }), prazo: (e) => anotar({ prazo: e.target.value }) }, trancar: () => anotar({ priv: !q.priv }), fecharObs: () => this.setState({ nota: null }),
 salvarObs: () => { if (!q.texto.trim()) { this.setState({ aviso: 'Escreva a observação.' }); return; } this.manda('obs', { atividade: q.id, t: q.t, texto: q.texto, prazo: q.prazo, priv: q.priv }, { nota: null, aberta: -1 }); },
-f: Object.assign({ velha: fo.id != null, acao: fo.id != null ? 'Editar' : 'Nova', rotulo: fo.id != null ? 'Editar atividade' : 'Nova atividade', apaga: fo.certeza ? 'Confirmar exclusão' : 'Excluir' }, fo), mesAtual: MES[ATUAL], previstas: nAtual + (nAtual === 1 ? ' atividade prevista' : ' atividades previstas'),
+f: Object.assign({ velha: fo.id != null, acao: fo.id != null ? 'Editar' : 'Nova', rotulo: fo.id != null ? 'Editar atividade' : 'Nova atividade', apaga: fo.certeza ? 'Confirmar exclusão' : 'Excluir' }, fo), mesAtual: MES[ATUAL], recorrentes: ((n) => n + (n === 1 ? ' atividade' : ' atividades') + ' ao longo do ano')(dados.filter((d) => d[1] === 0).length), previstas: nAtual + (nAtual === 1 ? ' atividade prevista' : ' atividades previstas'),
 ano, filtros, verAno: mes < 0, verMes: mes >= 0, fora: !perfil && !s.carregando, pedeSenha: s.configurado, configura: !s.configurado, aviso: s.aviso, comAviso: !!perfil && !!s.aviso, fecharAviso: () => this.setState({ aviso: '' }), rotuloEntrar: s.ocupado ? 'Entrando…' : 'Entrar', cred: { senha: leia('senha'), codigo: leia('codigo'), adm: leia('adm'), mun: leia('mun') },
 entrar: (e) => { e.preventDefault(); this.manda('entrar', { senha: cr.senha || '' }, Object.assign({ mes: ATUAL, cat: '' }, tela0)).then((r) => { if (r) cr.senha = ''; }); },
 configurar: (e) => { e.preventDefault(); this.manda('configurar', { codigo: cr.codigo || '', adm: cr.adm || '', mun: cr.mun || '' }, perfil ? { comSenhas: false, aviso: 'Senhas trocadas.' } : tela0).then((r) => { if (r) this.cred = {}; }); },
 comSenhas: s.comSenhas && editando, abrirSenhas: () => this.setState({ comSenhas: true, form: null, nota: null }), fecharSenhas: () => this.setState({ comSenhas: false }), nomeGrupo: s.nomeGrupo, digitaNome: (e) => this.setState({ nomeGrupo: e.target.value }), novoTitulo: s.novoTitulo, dentro: !!perfil, sair: () => this.manda('sair', {}, { tela: 'abertura' }), nomePerfil: editando ? 'Administrador' : 'Município de Içara', gente, andamento, larguraGente: doMes.length > 4 ? 66 + 'px' : 82 + 'px', anterior: passo(-1), proximo: passo(1), pendencias: pend ? pend + (pend === 1 ? ' pendência' : ' pendências') : '', temPend: pend ? 'inline-block' : 'none', nav, em, cats, calendario, itens, grupos, tituloMes: MES[mes], vazio: !itens.length, nomeCat: { p: 'Programa Prefeito Amigo da Criança, Fundação Abrinq', c: 'Conselho Municipal dos Direitos da Criança e do Adolescente', i: 'Conselho Municipal dos Direitos da Pessoa Idosa' }[cat] || '', editando, vendo: !editando, form: !!s.form, fase: s.fase, destino: s.destino, pegaPalco: this.pegaPalco, pegaRolo: this.pegaRolo,
-irContinuas: (e) => this.ir('atividades', { mes: 0 }, e),
+irContinuas: (e) => this.ir('atividades', { mes: 0, cat: '', aberta: -1 }, e),
 abrirForm: () => this.setState({ nota: null, form: { titulo: '', cat: cat || 'p', mes: String(mes < 0 ? ATUAL : mes), texto: '', sit: '0', data: '' } }), fecharForm: () => this.setState({ form: null }),
 digita: { titulo: campo('titulo'), texto: campo('texto'), cat: campo('cat'), mes: campo('mes'), data: campo('data'), sit: campo('sit') }, opcoesMes: ordem.map((v) => ({ v: String(v), nome: MES[v] })),
 salvar: () => { if (!fo.titulo.trim()) { this.setState({ aviso: 'Escreva o título da atividade.' }); return; }
